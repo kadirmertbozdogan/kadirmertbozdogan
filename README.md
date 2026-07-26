@@ -52,14 +52,7 @@ Building software, learning continuously, and solving real-world problems.
 </td>
 </tr>
 
-<tr>
-<td><b>Cloud & DevOps</b></td>
-<td>
 
-<img src="https://skillicons.dev/icons?i="/>
-
-</td>
-</tr>
 
 <tr>
 <td><b>Databases</b></td>
@@ -70,14 +63,6 @@ Building software, learning continuously, and solving real-world problems.
 </td>
 </tr>
 
-<tr>
-<td><b>Tools</b></td>
-<td>
-
-<img src="https://skillicons.dev/icons?i="/>
-
-</td>
-</tr>
 
 </table>
 
