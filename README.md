@@ -38,7 +38,7 @@ Building software, learning continuously, and solving real-world problems.
 <td><b>Languages</b></td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=cs,go,py,java,bash,powershell"/>
+<img src="https://skillicons.dev/icons?i=cs,py"/>
 
 </td>
 </tr>
@@ -47,7 +47,7 @@ Building software, learning continuously, and solving real-world problems.
 <td><b>Frameworks</b></td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=dotnet,flask"/>
+<img src="https://skillicons.dev/icons?i=dotnet"/>
 
 </td>
 </tr>
@@ -56,7 +56,7 @@ Building software, learning continuously, and solving real-world problems.
 <td><b>Cloud & DevOps</b></td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,kafka,rabbitmq,cloudflare"/>
+<img src="https://skillicons.dev/icons?i="/>
 
 </td>
 </tr>
@@ -65,7 +65,7 @@ Building software, learning continuously, and solving real-world problems.
 <td><b>Databases</b></td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql"/>
+<img src="https://skillicons.dev/icons?i=mysql"/>
 
 </td>
 </tr>
@@ -74,7 +74,7 @@ Building software, learning continuously, and solving real-world problems.
 <td><b>Tools</b></td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=git,linux,postman"/>
+<img src="https://skillicons.dev/icons?i="/>
 
 </td>
 </tr>
