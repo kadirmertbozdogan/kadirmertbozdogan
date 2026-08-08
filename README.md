@@ -40,6 +40,12 @@ Building my full-stack development skills through real projects, one step at a t
 
 ---
 
+## 🚀 Projects
+
+Projects from my Full-Stack development journey will be added here as I build them.
+
+---
+
 # 📊 GitHub Statistics
 
 <div align="center">
