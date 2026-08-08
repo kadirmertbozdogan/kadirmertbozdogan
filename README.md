@@ -1,9 +1,9 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=👋%20Hi%20I'm%20Kadir%20Mert%20Bozdoğan&fontAlign=50&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 <div align="center">
 
-### Computer Programmer
+### Computer Programmer | Full-Stack Developer in Progress
 
-Building software, learning continuously, and solving real-world problems.
+Building my full-stack development skills through real projects, one step at a time.
 
 <p>
 
@@ -21,54 +21,24 @@ Building software, learning continuously, and solving real-world problems.
 
 ---
 
-# 💡 About Me
+## 💡 About Me
 
-- 💻 Passionate about software programmer and modern application development.
-- 🚀 Interested in building reliable, scalable, and maintainable software.
-- 🌱 Continuously learning new technologies, tools, and engineering practices.
-- 🤝 Open to collaboration, open-source projects, and new opportunities.
-- ⚡ Enjoy solving challenging problems with clean and efficient solutions.
-
----
-
-# 🛠 Tech Stack
-
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=cs,py"/>
-
-</td>
-</tr>
-
-<tr>
-<td><b>Frameworks</b></td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=dotnet"/>
-
-</td>
-</tr>
-
-
-
-<tr>
-<td><b>Databases</b></td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-</td>
-</tr>
-
-
-</table>
+- 💻 Computer Programmer focused on becoming a Full-Stack Developer.
+- 🚀 Currently following an 18-month project-based Full-Stack development roadmap.
+- 🌱 Learning by building real projects and documenting my progress on GitHub.
+- 🧠 Focused on understanding how things work, not just copying code.
+- 🎯 Goal: Build a strong portfolio and become job-ready as a Full-Stack Developer.
 
 ---
 
+## 🎯 Current Focus
 
+- 🌐 Learning the foundations of Web Development
+- 🔧 Improving my Git & GitHub workflow
+- 🏗️ Building projects as part of my Full-Stack roadmap
+- 📈 Committing my progress consistently
+
+---
 
 # 📊 GitHub Statistics
 
