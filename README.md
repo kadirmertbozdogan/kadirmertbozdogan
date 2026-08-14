@@ -61,7 +61,7 @@ A responsive game portal built as the first project in my 18-month Full-Stack de
 **Technologies:** HTML5, CSS3, Git, GitHub
 **Status:** In Progress
 
-[View project files](./mert-game-portal/)
+[View project files](./full-stack/mert-game-portal)
 
 ### 📚 Week 1 Progress
 
