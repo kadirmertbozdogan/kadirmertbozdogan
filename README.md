@@ -42,7 +42,36 @@ Building my full-stack development skills through real projects, one step at a t
 
 ## 🚀 Projects
 
-Projects from my Full-Stack development journey will be added here as I build them.
+### 🎮 Mert Game Portal
+
+A responsive game portal built as the first project in my 18-month Full-Stack development roadmap.
+
+#### Current Features
+
+* Semantic HTML5 page structure
+* Responsive game catalog with CSS Grid
+* Flexible component layouts with Flexbox
+* Featured game card
+* Accessible game search form
+* Category and free-to-play filters
+* Form validation and reset controls
+* Keyboard focus indicators
+* Responsive mobile layout
+
+**Technologies:** HTML5, CSS3, Git, GitHub
+**Status:** In Progress
+
+[View project files](./mert-game-portal/)
+
+### 📚 Week 1 Progress
+
+* Learned semantic HTML and accessible page structure
+* Practiced CSS selectors, the box model, Flexbox and Grid
+* Built responsive game and statistics cards
+* Created accessible and responsive form controls
+* Used Git commits and GitHub pushes throughout development
+* Practiced debugging HTML structure and CSS layout issues
+
 
 ---
 
